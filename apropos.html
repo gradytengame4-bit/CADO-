@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="À propos du Comité des Adolescents et Jeunes (CADO) de Kasa-Vubu : mission, vision, valeurs et organisation.">
+    <title>À propos | CADO Kasa-Vubu</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="index.js" defer></script>
+</head>
+<body>
+    <header class="site-header">
+        <div class="header-inner">
+            <a href="index.html" class="brand">
+                <img src="img/logo.jpg" alt="Logo CADO Kasa-Vubu" class="brand-logo">
+                <span class="brand-name">CADO Kasa-Vubu</span>
+            </a>
+
+            <button type="button" class="menu-toggle" aria-label="Ouvrir le menu" aria-expanded="false">
+                Menu
+            </button>
+
+            <nav class="site-nav" aria-label="Navigation principale">
+                <a href="index.html">Accueil</a>
+                <a href="apropos.html" class="active">À propos</a>
+                <a href="activites.html">Activités</a>
+                <a href="galerie.html">Galerie</a>
+                <a href="actualite.html">Actualité</a>
+                <a href="contact.html">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- En-tête de page -->
+        <section class="hero">
+            <div class="hero-inner">
+                <div class="hero-text">
+                    <span class="hero-badge">Identité &amp; mission</span>
+                    <h1>À propos de CADO Kasa-Vubu</h1>
+                    <p class="hero-slogan">Formés aujourd'hui pour mieux vivre demain.</p>
+                    <p class="hero-intro">
+                        Le Comité des Adolescents et Jeunes (CADO) de Kasa-Vubu œuvre pour l'information,
+                        la protection et l'épanouissement citoyen des jeunes de la commune.
+                    </p>
+                    <div class="hero-actions">
+                        <a href="activites.html" class="btn-primary">Voir nos activités</a>
+                        <a href="contact.html" class="btn-secondary">Contacter le comité</a>
+                    </div>
+                </div>
+                <div class="photo">
+                    <img src="img/comite.jpg" alt="Équipe du Comité des Adolescents et Jeunes de Kasa-Vubu">
+                </div>
+            </div>
+        </section>
+
+        <!-- Histoire, Vision, Mission -->
+        <section class="activites" aria-labelledby="titre-identite">
+            <h2 id="titre-identite" class="titre-section">Notre cadre d'action</h2>
+
+            <div class="activite">
+                <span class="card-num">01</span>
+                <h3>Notre histoire</h3>
+                <p>
+                    Né de la volonté de jeunes pairs engagés à Kasa-Vubu, le comité offre un espace
+                    d'écoute et de dialogue adapté aux réalités quotidiennes des adolescents.
+                </p>
+            </div>
+
+            <div class="activite">
+                <span class="card-num">02</span>
+                <h3>Notre mission</h3>
+                <p>
+                    Informer, sensibiliser et orienter les jeunes sur la santé sexuelle et reproductive,
+                    la prévention des violences et la responsabilité citoyenne.
+                </p>
+            </div>
+
+            <div class="activite">
+                <span class="card-num">03</span>
+                <h3>Notre vision</h3>
+                <p>
+                    Construire une génération autonome, respectée et capable de porter des initiatives
+                    durables au sein de sa communauté.
+                </p>
+            </div>
+        </section>
+
+        <!-- Valeurs -->
+        <section class="valeur" aria-labelledby="titre-valeurs-apropos">
+            <h2 id="titre-valeurs-apropos" class="titre-section">Nos valeurs fondatrices</h2>
+            <ul class="liste-valeur">
+                <li>Respect</li>
+                <li>Écoute</li>
+                <li>Solidarité</li>
+                <li>Engagement</li>
+                <li>Équité</li>
+            </ul>
+        </section>
+
+        <!-- Approche / Fonctionnement -->
+        <section class="actus-apercu" aria-labelledby="titre-approche">
+            <div class="section-head">
+                <h2 id="titre-approche" class="titre-section">Comment nous travaillons</h2>
+                <a href="galerie.html" class="lien-voir-tout">Découvrir la galerie →</a>
+            </div>
+
+            <div class="actus-grid">
+                <article class="actu-card">
+                    <span class="actu-tag">Pair-à-pair</span>
+                    <h3>Causeries et ateliers de proximité</h3>
+                    <p>Des échanges directs et bienveillants animés par des jeunes formés pour lever les tabous.</p>
+                </article>
+
+                <article class="actu-card">
+                    <span class="actu-tag">Partenariats</span>
+                    <h3>Coordination locale et scolaire</h3>
+                    <p>Collaboration avec les écoles, structures sanitaires et acteurs communautaires de Kasa-Vubu.</p>
+                </article>
+
+                <article class="actu-card">
+                    <span class="actu-tag">Suivi</span>
+                    <h3>Orientation et accompagnement</h3>
+                    <p>Redirection vers des ressources fiables lorsque les jeunes ont besoin d'un appui spécialisé.</p>
+                </article>
+            </div>
+        </section>
+
+        <!-- Appel à l'action -->
+        <section class="cta-banner" aria-label="Rejoindre CADO">
+            <div class="cta-inner">
+                <div>
+                    <h2>Envie de collaborer avec CADO Kasa-Vubu ?</h2>
+                    <p>Écoles, associations, partenaires ou jeunes volontaires : échangeons sur vos projets.</p>
+                </div>
+                <a href="contact.html" class="btn-primary">Nous écrire</a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="pied-page">
+        <div class="footer-inner">
+            <p>CADO Kasa-Vubu — Comité des Adolescents et Jeunes</p>
+            <p>&copy; <span id="annee">2026</span> Tous droits réservés.</p>
+        </div>
+    </footer>
+</body>
+</html>

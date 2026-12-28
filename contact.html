@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contactez le Comité des Adolescents et Jeunes (CADO) de Kasa-Vubu : coordonnées, partenariats et formulaire de message.">
+    <title>Contact | CADO Kasa-Vubu</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="index.js" defer></script>
+</head>
+<body>
+    <header class="site-header">
+        <div class="header-inner">
+            <a href="index.html" class="brand">
+                <!-- 👉 PHOTO ICI : logo du comité (ex. img/logo.jpg ou .png) -->
+                <img src="img/logo.jpg" alt="Logo CADO Kasa-Vubu" class="brand-logo">
+                <span class="brand-name">CADO Kasa-Vubu</span>
+            </a>
+
+            <button type="button" class="menu-toggle" aria-label="Ouvrir le menu" aria-expanded="false">
+                Menu
+            </button>
+
+            <nav class="site-nav" aria-label="Navigation principale">
+                <a href="index.html">Accueil</a>
+                <a href="apropos.html">À propos</a>
+                <a href="activites.html">Activités</a>
+                <a href="galerie.html">Galerie</a>
+                <a href="actualite.html">Actualité</a>
+                <a href="contact.html" class="active">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- En-tête de page -->
+        <section class="hero">
+            <div class="hero-inner">
+                <div class="hero-text">
+                    <span class="hero-badge">Échange &amp; partenariat</span>
+                    <h1>Contacter CADO Kasa-Vubu</h1>
+                    <p class="hero-slogan">Un message, une invitation ou une collaboration.</p>
+                    <p class="hero-intro">
+                        Écoles, structures sanitaires, organisations locales ou jeunes de la commune :
+                        écrivez-nous pour planifier une séance, rejoindre le comité ou poser vos questions.
+                    </p>
+                    <div class="photo">
+                        <a href="#formulaire-contact" class="btn-primary">Envoyer un message</a>
+                        <a href="activites.html" class="btn-secondary">Découvrir nos axes</a>
+                    </div>
+                </div>
+                <div class="hero-media">
+                    <!-- 👉 PHOTO ICI : photo d'accueil/rencontre du comité (ex. img/comite.jpg) -->
+                    <img src="img/comite.jpg" alt="Équipe de CADO Kasa-Vubu disponible pour vos initiatives">
+                </div>
+            </div>
+        </section>
+
+        <!-- Coordonnées et canaux -->
+        <!-- Coordonnées et canaux -->
+<section class="activites" aria-labelledby="titre-coordonnees">
+
+    <h2 id="titre-coordonnees" class="titre-section">
+        Nos coordonnées
+    </h2>
+
+    <div class="activite">
+        <span class="card-num">01</span>
+        <h3>Localisation</h3>
+        <p>
+            Commune de Kasa-Vubu, Kinshasa —
+            Lisala, Shaba.
+        </p>
+    </div>
+
+    <div class="activite">
+        <span class="card-num">02</span>
+        <h3>Téléphone / WhatsApp</h3>
+        <p>
+            <a href="https://wa.me/243863071582">
+                +243 863071582
+            </a>
+            pour les urgences et rendez-vous.
+        </p>
+    </div>
+
+    <div class="activite">
+        <span class="card-num">03</span>
+        <h3>Courriel &amp; réseaux</h3>
+        <p>
+            <a href="mailto:cadocommunal249@gmail.com">
+                cadocommunal249@gmail.com
+            </a>
+            / pages officielles CADO Kasa-Vubu.
+        </p>
+        <a href="https://www.facebook.com/profile.php?id=61556394777032"
+           target="_blank" rel="noopener noreferrer">
+            Voir notre page Facebook
+        </a>
+    </div>
+
+</section>
+        <!-- Formulaire de contact -->
+        <section id="formulaire-contact" class="actus-apercu" aria-labelledby="titre-formulaire">
+            <div class="section-head">
+                <h2 id="titre-formulaire" class="titre-section">Écrire au comité</h2>
+                <a href="apropos.html" class="lien-voir-tout">En savoir plus sur CADO →</a>
+            </div>
+
+            <div class="actu-card">
+                <form action="https://formspree.io/f/xqpbwrkp" method="post" class="contact-form">
+                    <div class="form-row">
+                        <label for="nom">Nom complet</label>
+                        <input type="text" id="nom" name="nom" placeholder="Votre nom ou organisation" required>
+                    </div>
+
+                    <div class="form-row">
+                        <label for="contact">Adresse e-mail ou téléphone</label>
+                        <input type="text" id="contact" name="contact"placeholder="exemple@domaine.org ou +243..." required>
+                    </div>
+                    <div class="form-row">
+                        <label for="sujet">Objet de la demande</label>
+                        <select id="sujet" name="sujet">
+                            <option value="sensibilisation">Demande de séance de sensibilisation</option>
+                            <option value="partenariat">Proposition de partenariat</option>
+                            <option value="adhesion">Rejoindre CADO Kasa-Vubu</option>
+                            <option value="autre">Autre question</option>
+                        </select>
+                    </div>
+
+                    <div class="form-row">
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" rows="5" placeholder="Décrivez votre besoin, la date souhaitée ou votre question..." required></textarea>
+                    </div>
+
+                    <button type="submit" class="btn-primary">Envoyer le message</button>
+                </form>
+            </div>
+        </section>
+
+        <!-- Bandeau final -->
+        <section class="cta-banner" aria-label="Explorer le site">
+            <div class="cta-inner">
+                <div>
+                    <h2>Envie de voir nos actions en images ?</h2>
+                    <p>Consultez nos derniers comptes rendus et albums photos.</p>
+                </div>
+                <a href="galerie.html" class="btn-primary">Visiter la galerie</a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="pied-page">
+        <div class="footer-inner">
+            <p>CADO Kasa-Vubu — Comité des Adolescents et Jeunes</p>
+            <p>&copy; <span id="annee">2026</span> Tous droits réservés.</p>
+        </div>
+    </footer>
+</body>
+</html>

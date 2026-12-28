@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Actualités, ateliers, conférences et annonces du Comité des Adolescents et Jeunes (CADO) de Kasa-Vubu.">
+    <title>Actualité | CADO Kasa-Vubu</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="index.js" defer></script>
+</head>
+<body>
+    <header class="site-header">
+        <div class="header-inner">
+            <a href="index.html" class="brand">
+                <!-- 👉 PHOTO ICI : logo du comité (ex. img/logo.jpg ou .png) -->
+                <img src="img/logo.jpg" alt="Logo CADO Kasa-Vubu" class="brand-logo">
+                <span class="brand-name">CADO Kasa-Vubu</span>
+            </a>
+
+            <button type="button" class="menu-toggle" aria-label="Ouvrir le menu" aria-expanded="false">
+                Menu
+            </button>
+
+            <nav class="site-nav" aria-label="Navigation principale">
+                <a href="index.html">Accueil</a>
+                <a href="apropos.html">À propos</a>
+                <a href="activites.html">Activités</a>
+                <a href="galerie.html">Galerie</a>
+                <a href="actualite.html" class="active">Actualité</a>
+                <a href="contact.html">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- En-tête de page -->
+        <section class="hero">
+            <div class="hero-inner">
+                <div class="hero-text">
+                    <span class="hero-badge">Journal &amp; annonces</span>
+                    <h1>Actualités de CADO Kasa-Vubu</h1>
+                    <p class="hero-slogan">Suivre nos descentes, ateliers et initiatives locales.</p>
+                    <p class="hero-intro">
+                        Retrouvez les derniers comptes rendus d'activités, les rencontres scolaires et les
+                        prochains rendez-vous dédiés aux adolescents et jeunes de Kasa-Vubu.
+                    </p>
+                    <div class="hero-actions">
+                        <a href="#articles" class="btn-primary">Lire les articles</a>
+                        <a href="contact.html" class="btn-secondary">Inviter le comité</a>
+                    </div>
+                </div>
+                <div class="hero-media">
+                    <!-- 👉 PHOTO ICI : photo principale de couverture des actualités (ex. img/comite.jpg) -->
+                    <img src="img/comite.jpg" alt="Équipe de CADO Kasa-Vubu lors d'une activité récente">
+                </div>
+            </div>
+        </section>
+
+        <!-- Liste des articles / temps forts -->
+        <section id="articles" class="actus-apercu" aria-labelledby="titre-articles">
+            <div class="section-head">
+                <h2 id="titre-articles" class="titre-section">À la une à Kasa-Vubu</h2>
+                <a href="galerie.html" class="lien-voir-tout">Voir la galerie photos →</a>
+            </div>
+
+            <div class="actus-grid">
+                <article id="article-1" class="actu-card">
+                    <img src="img/publique3.jpg" alt="Atelier santé sexuelle et dialogue avec les jeunes">
+                    <span class="actu-tag">Sensibilisation</span>
+                    <h3>Atelier santé &amp; dialogue avec les jeunes</h3>
+                    <p>
+                        Échanges pratiques sur la prévention, l'écoute et l'autonomie des adolescents,
+                        animés par nos pairs éducateurs à Kasa-Vubu.
+                    </p>
+                    <a href="activites.html">Voir l'axe Santé →</a>
+                </article>
+
+                <article id="article-2" class="actu-card">
+                    <!-- 👉 PHOTO ICI : Photo Article 2 — Orientation scolaire et citoyenne -->
+                    <img src="img/tourne10.jpeg" alt="Rencontre d'orientation scolaire et citoyenne">
+                    <span class="actu-tag">Communauté</span>
+                    <h3>Rencontre d'orientation scolaire et citoyenne</h3>
+                    <p>
+                        Accompagnement des élèves autour des valeurs, du leadership, de la protection
+                        des droits et de la préparation de leurs projets.
+                    </p>
+                    <a href="apropos.html">Découvrir notre mission →</a>
+                </article>
+
+                <article id="article-3" class="actu-card">
+                     <img src="img/famille.jpeg" alt="Rencontre d'orientation scolaire et citoyenne">
+                    <span class="actu-tag">conférence</span>
+                    <h3>Conférence-débat sur la santé et les droits sexuels et reproductifs</h3>
+                    <p>
+                        Échanges et discussions avec les adolescents et les jeunes 
+                        sur la santé sexuelle et reproductive, la prévention des IST/VIH, les droits reproductifs et l'accès à une information fiable.
+                    </p>
+                    <a href="contact.html">contact nous  →</a>
+                </article>
+            </section>
+    </main>
+    <footer class="pied-page">
+        <div class="footer-inner">
+            <p>CADO Kasa-Vubu — Comité des Adolescents et Jeunes</p>
+            <p>&copy; <span id="annee">2026</span> Tous droits réservés.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
